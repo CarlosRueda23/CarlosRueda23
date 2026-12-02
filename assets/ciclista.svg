@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Ciclista subiendo un puerto de montaña al atardecer">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="0.55" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff7d6"/>
+      <stop offset="0.6" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+    <g id="spokes">
+      <circle r="22" fill="none" stroke="#111827" stroke-width="4"/>
+      <g stroke="#e5e7eb" stroke-width="1">
+        <line x1="-20" y1="0" x2="20" y2="0"/>
+        <line x1="0" y1="-20" x2="0" y2="20"/>
+        <line x1="-14" y1="-14" x2="14" y2="14"/>
+        <line x1="-14" y1="14" x2="14" y2="-14"/>
+      </g>
+      <circle r="3" fill="#9ca3af"/>
+    </g>
+    <g id="pine">
+      <polygon points="0,-34 -11,-8 11,-8" />
+      <polygon points="0,-24 -14,4 14,4" />
+      <rect x="-2" y="4" width="4" height="7"/>
+    </g>
+  </defs>
+
+  <!-- Cielo y sol -->
+  <rect width="900" height="320" fill="url(#sky)"/>
+  <circle cx="700" cy="150" r="90" fill="url(#sun)"/>
+  <circle cx="700" cy="150" r="38" fill="#fff1b8"/>
+
+  <!-- Nubes -->
+  <g fill="#fff" opacity="0.35">
+    <ellipse cx="160" cy="60" rx="60" ry="10"/>
+    <ellipse cx="200" cy="52" rx="34" ry="9"/>
+    <ellipse cx="560" cy="44" rx="70" ry="9"/>
+  </g>
+
+  <!-- Montañas lejanas -->
+  <path d="M0,210 L90,140 L160,175 L260,95 L360,170 L450,120 L540,165 L640,90 L760,160 L840,120 L900,150 L900,320 L0,320Z" fill="#7c5a91" opacity="0.75"/>
+  <!-- Nieve en las cumbres -->
+  <g fill="#f5f3ff" opacity="0.8">
+    <polygon points="260,95 245,108 255,106 262,112 270,104 276,107"/>
+    <polygon points="640,90 624,104 634,102 642,108 650,100 657,103"/>
+  </g>
+
+  <!-- Montañas medias con zigzag de carretera -->
+  <path d="M0,250 L120,190 L230,230 L340,170 L470,235 L590,180 L720,240 L900,200 L900,320 L0,320Z" fill="#4c3b6e"/>
+  <path d="M300,232 L360,214 L318,200 L372,186 L340,176" fill="none" stroke="#f3e8ff" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/>
+
+  <!-- Ladera del puerto -->
+  <path d="M0,300 C300,280 600,200 900,150 L900,320 L0,320Z" fill="#1f3b2d"/>
+  <g fill="#163024">
+    <use href="#pine" x="120" y="304"/>
+    <use href="#pine" x="150" y="308" transform="scale(1)"/>
+    <use href="#pine" x="760" y="210"/>
+    <use href="#pine" x="800" y="206"/>
+    <use href="#pine" x="840" y="198"/>
+  </g>
+
+  <!-- Carretera -->
+  <path d="M0,300 C300,280 600,200 900,150" fill="none" stroke="#374151" stroke-width="14"/>
+  <path d="M0,300 C300,280 600,200 900,150" fill="none" stroke="#f9fafb" stroke-width="1.5" stroke-dasharray="12 10"/>
+
+  <!-- Cartel de kilómetro -->
+  <g transform="translate(250,272)">
+    <rect x="-1.5" y="-6" width="3" height="18" fill="#e5e7eb"/>
+    <rect x="-20" y="-30" width="40" height="26" rx="3" fill="#f9fafb" stroke="#111827" stroke-width="1.5"/>
+    <text x="0" y="-19" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#111827">KM 5</text>
+    <text x="0" y="-9" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#dc2626">9%</text>
+  </g>
+
+  <!-- Ciclista (inclinado según la pendiente) -->
+  <g transform="translate(450,229) rotate(-11)">
+    <!-- Ruedas girando -->
+    <g transform="translate(-36,-22)">
+      <use href="#spokes">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.4s" repeatCount="indefinite"/>
+      </use>
+    </g>
+    <g transform="translate(36,-22)">
+      <use href="#spokes">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.4s" repeatCount="indefinite"/>
+      </use>
+    </g>
+
+    <!-- Cuadro -->
+    <g stroke="#0ea5e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polyline points="-36,-22 -4,-20 -14,-56 -36,-22"/>
+      <polyline points="-14,-56 24,-54 -4,-20"/>
+      <line x1="24" y1="-54" x2="36" y2="-22"/>
+    </g>
+    <!-- Sillín y manillar -->
+    <line x1="-22" y1="-60" x2="-8" y2="-60" stroke="#111827" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-15" y1="-56" x2="-15" y2="-60" stroke="#111827" stroke-width="3"/>
+    <path d="M24,-56 L30,-58 Q36,-58 35,-52 Q34,-48 30,-49" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Bielas girando -->
+    <g transform="translate(-4,-20)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.4s" repeatCount="indefinite"/>
+        <line x1="0" y1="-9" x2="0" y2="9" stroke="#6b7280" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <circle r="5" fill="none" stroke="#6b7280" stroke-width="2"/>
+    </g>
+
+    <!-- Pierna trasera -->
+    <polyline points="-13,-66 -4,-46 -12,-26" fill="none" stroke="#1f2937" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Torso (maillot) -->
+    <path d="M-16,-64 Q-4,-92 14,-90" fill="none" stroke="#ef4444" stroke-width="11" stroke-linecap="round"/>
+    <path d="M-10,-76 Q0,-88 10,-88" fill="none" stroke="#fde047" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Pierna delantera -->
+    <polyline points="-13,-64 8,-50 2,-14" fill="none" stroke="#111827" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Zapatilla -->
+    <line x1="-1" y1="-12" x2="8" y2="-12" stroke="#f9fafb" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Brazo -->
+    <polyline points="12,-88 22,-72 31,-56" fill="none" stroke="#fcd5b5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="12" y1="-88" x2="18" y2="-79" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
+    <!-- Cabeza y casco -->
+    <circle cx="22" cy="-98" r="7.5" fill="#fcd5b5"/>
+    <path d="M13,-100 Q16,-112 28,-108 Q32,-104 30,-101 Z" fill="#facc15" stroke="#111827" stroke-width="1"/>
+    <line x1="24" y1="-99" x2="30" y2="-98" stroke="#111827" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

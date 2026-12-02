@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/ciclista.svg" alt="Ciclista subiendo un puerto" width="100%">
+</p>
+
 ## Hi there 👋
 
 <!--
