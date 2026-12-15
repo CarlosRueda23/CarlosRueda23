@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-labelledby="t">
+  <title id="t">3 años de experiencia en servicio al cliente</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1335"/><stop offset="1" stop-color="#170b36"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="halo" cx=".85" cy=".2" r=".55"><stop offset="0" stop-color="#c084fc" stop-opacity=".35"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>.p{animation:p 3.5s ease-in-out infinite}@keyframes p{0%,100%{opacity:.4}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.p{animation:none}}
+    .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.mono{font-family:Consolas,'SFMono-Regular','Liberation Mono',Menlo,monospace}</style>
+  </defs>
+  <rect x="20" y="22" width="568" height="306" rx="22" fill="#1e1b4b" opacity=".55"/>
+  <rect x="12" y="12" width="568" height="306" rx="22" fill="url(#bg)"/>
+  <rect x="12" y="12" width="568" height="306" rx="22" fill="url(#halo)"/>
+  <rect x="12" y="12" width="568" height="120" rx="22" fill="url(#gl)"/>
+  <rect x="13" y="13" width="566" height="304" rx="21" fill="none" stroke="url(#ac)" stroke-width="2"/>
+  <path d="M40 13h120" stroke="url(#ac)" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(486 96)" filter="url(#glow)">
+    <path d="M0-44 38.1-22 0 0-38.1-22Z" fill="#818cf8" fill-opacity=".55"/>
+    <path d="M-38.1-22 0 0 0 44-38.1 22Z" fill="#1e3a8a" fill-opacity=".85"/>
+    <path d="M0 0 38.1-22 38.1 22 0 44Z" fill="#4c1d95" fill-opacity=".85"/>
+    <path d="M0-44 38.1-22 38.1 22 0 44-38.1 22-38.1-22Z M-38.1-22 0 0 38.1-22 M0 0V44" fill="none" stroke="#bae6fd" stroke-width="1.6" stroke-linejoin="round"/>
+    <g transform="matrix(.866 -.5 0 1 0 0)" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linejoin="round"><rect x="8" y="9" width="28" height="19" rx="5"/><path d="M14 28l-2 6 7-6"/><path d="M15 18.5h.01M22 18.5h.01M29 18.5h.01" stroke-width="3.6" stroke-linecap="round"/></g>
+  </g>
+  <circle class="p" cx="486" cy="96" r="70" fill="none" stroke="#c084fc" stroke-opacity=".45" stroke-dasharray="2 7"/>
+  <g class="sans">
+    <text class="mono" x="44" y="62" font-size="14" fill="#818cf8" letter-spacing="3">EXPERIENCIA</text>
+    <text x="40" y="150" font-size="96" font-weight="800" fill="url(#ac)">3</text>
+    <text x="108" y="148" font-size="22" font-weight="700" fill="#e2e8f0" letter-spacing="3">AÑOS</text>
+    <text x="44" y="200" font-size="30" font-weight="700" fill="#f8fafc">Servicio al Cliente</text>
+    <g font-size="15" fill="#e2e8f0">
+      <rect x="44" y="226" width="186" height="34" rx="17" fill="#ffffff" fill-opacity=".05" stroke="#818cf8" stroke-opacity=".55"/>
+      <text x="137" y="248" text-anchor="middle">Atención al cliente</text>
+      <rect x="240" y="226" width="130" height="34" rx="17" fill="#ffffff" fill-opacity=".05" stroke="#c084fc" stroke-opacity=".55"/>
+      <text x="305" y="248" text-anchor="middle">Comunicación</text>
+      <rect x="44" y="270" width="226" height="34" rx="17" fill="#ffffff" fill-opacity=".05" stroke="#818cf8" stroke-opacity=".55"/>
+      <text x="157" y="292" text-anchor="middle">Resolución de conflictos</text>
+    </g>
+  </g>
+</svg>

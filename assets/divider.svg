@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Separador">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0" x2="1">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <style>.p{animation:p 3s ease-in-out infinite}@keyframes p{0%,100%{opacity:.5}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+  </defs>
+  <path d="M60 18H560" stroke="url(#l)" stroke-width="2"/>
+  <path d="M640 18H1140" stroke="url(#r)" stroke-width="2"/>
+  <path d="M300 22H548M652 22H900" stroke="#6366f1" stroke-opacity=".35"/>
+  <circle cx="548" cy="18" r="3" fill="#38bdf8"/>
+  <circle cx="652" cy="18" r="3" fill="#a855f7"/>
+  <g transform="translate(600 18)">
+    <path class="p" d="M0-16 13.86-8 13.86 8 0 16-13.86 8-13.86-8Z" fill="none" stroke="#818cf8" stroke-opacity=".5"/>
+    <path d="M0-10 8.66-5 0 0-8.66-5Z" fill="#60a5fa"/>
+    <path d="M-8.66-5 0 0 0 10-8.66 5Z" fill="#1d4ed8"/>
+    <path d="M0 0 8.66-5 8.66 5 0 10Z" fill="#7c3aed"/>
+  </g>
+</svg>
