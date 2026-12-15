@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Experiencia">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4c1d95"/></linearGradient>
+    <radialGradient id="g" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#3b82f6"/><stop offset=".55" stop-color="#3730a3"/><stop offset="1" stop-color="#2e1065"/></radialGradient>
     <linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
   </defs>
-  <path d="M32 11 52.78 23V47L32 59 11.22 47V23Z" fill="#0b0920"/>
-  <path d="M32 6 52.78 18V42L32 54 11.22 42V18Z" fill="url(#g)" stroke="url(#s)" stroke-width="2"/>
-  <path d="M32 6 52.78 18 32 30 11.22 18Z" fill="#fff" fill-opacity=".07"/>
-  <g fill="none" stroke="#e0f2fe" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="25" width="24" height="16" rx="2.5"/><path d="M27 25v-3.5h10V25M20 32h24M32 30.5v3"/></g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#38bdf8" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="2 4"/>
+  <circle cx="32" cy="35" r="22" fill="#05061a"/>
+  <circle cx="32" cy="32" r="22" fill="url(#g)" stroke="url(#s)" stroke-width="2"/>
+  <path d="M17 24a17 17 0 0 1 16-9" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="54" cy="12" r="3.2" fill="#c084fc"/>
+  <circle cx="8" cy="50" r="1.4" fill="#e0f2fe"/><circle cx="57" cy="52" r="1" fill="#e0f2fe"/>
+  <g fill="none" stroke="#e0f2fe" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 15c5 4 7 10 7 17l-3 5h-8l-3-5c0-7 2-13 7-17Z"/><circle cx="32" cy="27" r="2.8"/><path d="M25 32l-4 6 5-1M39 32l4 6-5-1M30 41v4M34 41v4"/></g>
 </svg>

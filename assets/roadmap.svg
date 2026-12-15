@@ -1,62 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t d">
-  <title id="t">Objetivos profesionales — hoja de ruta</title>
-  <desc id="d">Tres escalones: base de experiencia en logística y servicio al cliente; aprendizaje actual de Claude e IA, HTML y Excel en nivel básico; objetivo de aprendizaje continuo y desarrollo de competencias tecnológicas.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t d">
+  <title id="t">Objetivos profesionales — trayectoria de la misión</title>
+  <desc id="d">Tres planetas en una trayectoria espacial: base de experiencia en logística y servicio al cliente; aprendizaje actual de Claude e IA, HTML y Excel en nivel básico; destino de aprendizaje continuo y desarrollo de competencias tecnológicas.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a1f"/><stop offset=".5" stop-color="#0c1335"/><stop offset="1" stop-color="#1b0b3d"/></linearGradient>
+    <radialGradient id="bg" cx=".5" cy="1" r="1.1"><stop offset="0" stop-color="#140a3a"/><stop offset=".6" stop-color="#05061a"/><stop offset="1" stop-color="#0a0f2c"/></radialGradient>
     <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
-    <linearGradient id="top1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient>
-    <linearGradient id="top2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#3730a3"/></linearGradient>
-    <linearGradient id="top3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9333ea"/><stop offset="1" stop-color="#6b21a8"/></linearGradient>
+    <radialGradient id="p1" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#7dd3fc"/><stop offset=".5" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0b1a4d"/></radialGradient>
+    <radialGradient id="p2" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#a5b4fc"/><stop offset=".5" stop-color="#4f46e5"/><stop offset="1" stop-color="#1e1b4b"/></radialGradient>
+    <radialGradient id="p3" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#f0abfc"/><stop offset=".5" stop-color="#9333ea"/><stop offset="1" stop-color="#2e1065"/></radialGradient>
+    <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#c084fc" stop-opacity=".2"/><stop offset=".5" stop-color="#f0abfc"/><stop offset="1" stop-color="#c084fc" stop-opacity=".2"/></linearGradient>
+    <pattern id="st" width="220" height="140" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="18" cy="22" r=".9" opacity=".7"/><circle cx="96" cy="80" r="1.1" opacity=".5"/><circle cx="160" cy="26" r=".7" opacity=".6"/><circle cx="196" cy="112" r="1" opacity=".6"/><circle cx="54" cy="122" r=".6" opacity=".5"/></g></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <g id="rk"><ellipse class="flame" cx="-15" cy="0" rx="9" ry="3.4" fill="#fbbf24"/><path d="M-8-5-14-10-10-3ZM-8 5-14 10-10 3Z" fill="#c084fc"/><path d="M15 0C9-6-3-6-9-5V5C-3 6 9 6 15 0Z" fill="#e0f2fe" stroke="#38bdf8"/><circle cx="4" r="2.4" fill="#1e3a8a" stroke="#38bdf8" stroke-width=".8"/></g>
     <style>
       .flow{stroke-dasharray:6 10;animation:fl 1.6s linear infinite}
       .pulse{animation:p 3s ease-in-out infinite}
+      .flame{animation:p .4s ease-in-out infinite}
       @keyframes fl{to{stroke-dashoffset:-32}}
-      @keyframes p{0%,100%{opacity:.3}50%{opacity:1}}
-      @media (prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}
+      @keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+      @media (prefers-reduced-motion:reduce){.flow,.pulse,.flame{animation:none}}
       .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.mono{font-family:Consolas,'SFMono-Regular','Liberation Mono',Menlo,monospace}
     </style>
   </defs>
   <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="24" fill="url(#st)"/>
   <rect x="1" y="1" width="1198" height="328" rx="23" fill="none" stroke="url(#acc)" stroke-opacity=".7" stroke-width="2"/>
-  <path class="flow" d="M330 262C400 262 420 244 490 244M710 244C780 244 800 226 870 226" fill="none" stroke="url(#acc)" stroke-width="2.5"/>
-  <path d="M862 220l10 6-10 6" fill="none" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Trayectoria -->
+  <path id="traj" d="M258 248C380 180 470 200 556 236M646 236C760 190 850 190 926 226" fill="none" stroke="url(#acc)" stroke-opacity=".3" stroke-width="2"/>
+  <path class="flow" d="M258 248C380 180 470 200 556 236M646 236C760 190 850 190 926 226" fill="none" stroke="url(#acc)" stroke-width="2.5"/>
+  <g filter="url(#glow)">
+    <use href="#rk" xlink:href="#rk">
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto" path="M258 248C380 180 470 200 556 236C590 250 615 250 646 236C760 190 850 190 926 226"/>
+    </use>
+  </g>
+
+  <!-- 01 · Plataforma -->
   <g>
-    <path d="M220 230L330 262 220 294 110 262Z" fill="url(#top1)" stroke="#38bdf8" stroke-width="1.6"/>
-    <path d="M110 262 220 294V312L110 280Z" fill="#14205a"/>
-    <path d="M220 294 330 262V280L220 312Z" fill="#2e1065"/>
-    <path d="M110 262 220 294 330 262M220 294V312" fill="none" stroke="#38bdf8" stroke-opacity=".6"/>
-    <ellipse class="pulse" cx="220" cy="262" rx="44" ry="13" fill="none" stroke="#e0f2fe" stroke-opacity=".7"/>
-    <text class="sans" x="220" y="269" text-anchor="middle" font-size="20" font-weight="800" fill="#f8fafc" transform="matrix(1 0 0 .7 0 80)">01</text>
+    <circle cx="220" cy="262" r="56" fill="none" stroke="#38bdf8" stroke-opacity=".35" stroke-dasharray="2 6"/>
+    <circle cx="220" cy="262" r="36" fill="url(#p1)" filter="url(#glow)"/>
+    <path d="M200 228v-14M196 214h8M240 228v-14M236 214h8" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round"/>
+    <path d="M196 228h48" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+    <text class="sans" x="220" y="270" text-anchor="middle" font-size="22" font-weight="800" fill="#f8fafc">01</text>
     <g class="sans" text-anchor="middle">
-      <text class="mono" x="220" y="76" font-size="13" fill="#38bdf8" letter-spacing="3">01 · BASE</text>
+      <text class="mono" x="220" y="76" font-size="13" fill="#38bdf8" letter-spacing="3">01 · PLATAFORMA</text>
       <text x="220" y="108" font-size="24" font-weight="700" fill="#f8fafc">Experiencia sólida</text>
       <text x="220" y="138" font-size="16" fill="#cbd5e1">10+ años en el sector logístico</text>
       <text x="220" y="160" font-size="16" fill="#cbd5e1">3 años en servicio al cliente</text>
     </g>
   </g>
+  <!-- 02 · En órbita -->
   <g>
-    <path d="M600 212L710 244 600 276 490 244Z" fill="url(#top2)" stroke="#818cf8" stroke-width="1.6"/>
-    <path d="M490 244 600 276V312L490 280Z" fill="#14205a"/>
-    <path d="M600 276 710 244V280L600 312Z" fill="#2e1065"/>
-    <path d="M490 244 600 276 710 244M600 276V312" fill="none" stroke="#818cf8" stroke-opacity=".6"/>
-    <ellipse class="pulse" cx="600" cy="244" rx="44" ry="13" fill="none" stroke="#e0f2fe" stroke-opacity=".7"/>
-    <text class="sans" x="600" y="251" text-anchor="middle" font-size="20" font-weight="800" fill="#f8fafc" transform="matrix(1 0 0 .7 0 75)">02</text>
+    <circle class="pulse" cx="600" cy="248" r="64" fill="none" stroke="#818cf8" stroke-opacity=".5" stroke-dasharray="2 6"/>
+    <circle cx="600" cy="248" r="44" fill="url(#p2)" filter="url(#glow)"/>
+    <circle cx="555" cy="210" r="6" fill="#c7d2fe"/>
+    <text class="sans" x="600" y="256" text-anchor="middle" font-size="22" font-weight="800" fill="#f8fafc">02</text>
     <g class="sans" text-anchor="middle">
-      <text class="mono" x="600" y="76" font-size="13" fill="#818cf8" letter-spacing="3">02 · EN CURSO</text>
+      <text class="mono" x="600" y="76" font-size="13" fill="#818cf8" letter-spacing="3">02 · EN ÓRBITA</text>
       <text x="600" y="108" font-size="24" font-weight="700" fill="#f8fafc">Aprendizaje tecnológico</text>
       <text x="600" y="138" font-size="16" fill="#cbd5e1">Claude e IA, HTML y Excel</text>
       <text x="600" y="160" font-size="16" fill="#cbd5e1">en nivel básico</text>
     </g>
   </g>
+  <!-- 03 · Destino -->
   <g>
-    <path d="M980 194L1090 226 980 258 870 226Z" fill="url(#top3)" stroke="#c084fc" stroke-width="1.6"/>
-    <path d="M870 226 980 258V312L870 280Z" fill="#14205a"/>
-    <path d="M980 258 1090 226V280L980 312Z" fill="#2e1065"/>
-    <path d="M870 226 980 258 1090 226M980 258V312" fill="none" stroke="#c084fc" stroke-opacity=".6"/>
-    <ellipse class="pulse" cx="980" cy="226" rx="44" ry="13" fill="none" stroke="#e0f2fe" stroke-opacity=".7"/>
-    <text class="sans" x="980" y="233" text-anchor="middle" font-size="20" font-weight="800" fill="#f8fafc" transform="matrix(1 0 0 .7 0 69)">03</text>
+    <path d="M890 240A90 18 0 0 1 1070 240" fill="none" stroke="url(#ring)" stroke-width="5" opacity=".5" transform="rotate(-12 980 240)"/>
+    <circle cx="980" cy="240" r="52" fill="url(#p3)" filter="url(#glow)"/>
+    <path d="M890 240A90 18 0 0 0 1070 240" fill="none" stroke="url(#ring)" stroke-width="5" transform="rotate(-12 980 240)"/>
+    <path d="M980 188v-18" stroke="#f0abfc" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="pulse" d="M980 170h18l-4 5 4 5h-18" fill="#c084fc"/>
+    <text class="sans" x="980" y="248" text-anchor="middle" font-size="22" font-weight="800" fill="#f8fafc">03</text>
     <g class="sans" text-anchor="middle">
-      <text class="mono" x="980" y="76" font-size="13" fill="#c084fc" letter-spacing="3">03 · OBJETIVO</text>
+      <text class="mono" x="980" y="76" font-size="13" fill="#c084fc" letter-spacing="3">03 · DESTINO</text>
       <text x="980" y="108" font-size="24" font-weight="700" fill="#f8fafc">Competencias digitales</text>
       <text x="980" y="138" font-size="16" fill="#cbd5e1">Aprendizaje continuo y</text>
       <text x="980" y="160" font-size="16" fill="#cbd5e1">desarrollo de competencias tecnológicas</text>

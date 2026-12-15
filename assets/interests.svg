@@ -17,10 +17,15 @@
       @media (prefers-reduced-motion:reduce){.flow,.float{animation:none}}
       .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.mono{font-family:Consolas,'SFMono-Regular','Liberation Mono',Menlo,monospace}
     </style>
+    <pattern id="st" width="220" height="140" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="18" cy="22" r=".9" opacity=".7"/><circle cx="96" cy="80" r="1.1" opacity=".5"/><circle cx="160" cy="26" r=".7" opacity=".6"/><circle cx="196" cy="112" r="1" opacity=".6"/><circle cx="54" cy="122" r=".6" opacity=".5"/></g></pattern>
+    <radialGradient id="pl" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#7dd3fc"/><stop offset=".45" stop-color="#4f46e5"/><stop offset=".85" stop-color="#3b0764"/><stop offset="1" stop-color="#14052e"/></radialGradient>
+    <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".25"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".25"/></linearGradient>
+    <clipPath id="pc"><circle r="58"/></clipPath>
   </defs>
   <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#st)"/>
   <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="url(#acc)" stroke-opacity=".7" stroke-width="2"/>
-  <text class="mono" x="600" y="42" font-size="14" fill="#38bdf8" letter-spacing="3" text-anchor="middle">LOGÍSTICA → FUTURO DIGITAL</text>
+  <text class="mono" x="600" y="42" font-size="14" fill="#38bdf8" letter-spacing="3" text-anchor="middle">✦ SISTEMA ESTELAR · LOGÍSTICA → FUTURO DIGITAL</text>
 
   <g fill="none" stroke-width="2">
     <path d="M540 190C470 190 440 120 366 120" stroke="#38bdf8" stroke-opacity=".25"/>
@@ -34,24 +39,30 @@
   </g>
 
   <circle cx="600" cy="190" r="110" fill="url(#core)"/>
-  <ellipse cx="600" cy="262" rx="80" ry="16" fill="none" stroke="#818cf8" stroke-opacity=".5" stroke-dasharray="3 6"/>
+  <circle cx="600" cy="186" r="84" fill="none" stroke="#818cf8" stroke-opacity=".45" stroke-dasharray="3 6"/>
   <g class="float">
-    <g transform="translate(600 182)" filter="url(#glow)">
-      <path d="M0-56 48.5-28 0 0-48.5-28Z" fill="url(#fTop)"/>
-      <path d="M-48.5-28 0 0 0 56-48.5 28Z" fill="#1e3a8a"/>
-      <path d="M0 0 48.5-28 48.5 28 0 56Z" fill="#4c1d95"/>
-      <path d="M0-56 48.5-28 48.5 28 0 56-48.5 28-48.5-28Z M-48.5-28 0 0 48.5-28 M0 0V56" fill="none" stroke="#bae6fd" stroke-width="1.8" stroke-linejoin="round"/>
-      <path d="M-24.25-42 24.25-14V42" fill="none" stroke="#e0f2fe" stroke-opacity=".8" stroke-width="3"/>
+    <g transform="translate(600 186)">
+      <path d="M-100 0A100 22 0 0 1 100 0" fill="none" stroke="url(#ring)" stroke-width="6" opacity=".55" transform="rotate(-14)"/>
+      <circle r="58" fill="url(#pl)" filter="url(#glow)"/>
+      <g clip-path="url(#pc)" fill="none" stroke-linecap="round">
+        <path d="M-66-22C-26-32 20-14 66-28" stroke="#a5b4fc" stroke-opacity=".25" stroke-width="7"/>
+        <path d="M-66 8C-20-2 26 18 66 4" stroke="#38bdf8" stroke-opacity=".2" stroke-width="10"/>
+        <path d="M-66 34C-20 22 30 42 66 28" stroke="#c084fc" stroke-opacity=".22" stroke-width="6"/>
+      </g>
+      <path d="M-100 0A100 22 0 0 0 100 0" fill="none" stroke="url(#ring)" stroke-width="6" transform="rotate(-14)"/>
+      <circle r="5" fill="#e0f2fe">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M0-84A84 84 0 1 1 0 84A84 84 0 1 1 0-84Z"/>
+      </circle>
     </g>
   </g>
-  <text class="sans" x="600" y="312" font-size="15" font-weight="700" fill="#cbd5e1" letter-spacing="3" text-anchor="middle">EXPERIENCIA LOGÍSTICA</text>
+  <text class="sans" x="600" y="312" font-size="15" font-weight="700" fill="#cbd5e1" letter-spacing="3" text-anchor="middle">PLANETA · EXPERIENCIA LOGÍSTICA</text>
 
   <g class="sans">
     <g transform="translate(50 84)">
       <rect x="6" y="8" width="310" height="72" rx="16" fill="#1e1b4b" opacity=".6"/>
       <rect width="310" height="72" rx="16" fill="url(#card)" stroke="#38bdf8" stroke-opacity=".8" stroke-width="1.5"/>
       <g transform="translate(40 36)">
-        <path d="M0-22 19-11V11L0 22-19 11V-11Z" fill="url(#hex)" stroke="#38bdf8" stroke-width="1.4"/>
+        <circle r="22" fill="url(#hex)" stroke="#38bdf8" stroke-width="1.4"/>
         <g fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0-10V10M-10 0H10M-7-7 7 7M-7 7 7-7"/></g>
       </g>
       <text x="74" y="43" font-size="20" font-weight="700" fill="#f1f5f9">Inteligencia Artificial</text>
@@ -60,7 +71,7 @@
       <rect x="6" y="8" width="310" height="72" rx="16" fill="#1e1b4b" opacity=".6"/>
       <rect width="310" height="72" rx="16" fill="url(#card)" stroke="#60a5fa" stroke-opacity=".8" stroke-width="1.5"/>
       <g transform="translate(40 36)">
-        <path d="M0-22 19-11V11L0 22-19 11V-11Z" fill="url(#hex)" stroke="#60a5fa" stroke-width="1.4"/>
+        <circle r="22" fill="url(#hex)" stroke="#60a5fa" stroke-width="1.4"/>
         <g fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-9" width="18" height="18" rx="2"/><rect x="-4" y="-4" width="8" height="8" rx="1"/><path d="M-4-13v4M4-13v4M-4 9v4M4 9v4M-13-4h4M-13 4h4M9-4h4M9 4h4"/></g>
       </g>
       <text x="74" y="43" font-size="20" font-weight="700" fill="#f1f5f9">Tecnología</text>
@@ -69,7 +80,7 @@
       <rect x="6" y="8" width="310" height="72" rx="16" fill="#1e1b4b" opacity=".6"/>
       <rect width="310" height="72" rx="16" fill="url(#card)" stroke="#a78bfa" stroke-opacity=".8" stroke-width="1.5"/>
       <g transform="translate(40 36)">
-        <path d="M0-22 19-11V11L0 22-19 11V-11Z" fill="url(#hex)" stroke="#a78bfa" stroke-width="1.4"/>
+        <circle r="22" fill="url(#hex)" stroke="#a78bfa" stroke-width="1.4"/>
         <g fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle r="5"/><path d="M0-12v3M0 9v3M-12 0h3M9 0h3M-8.5-8.5l2 2M6.5 6.5l2 2M-8.5 8.5l2-2M6.5-6.5l2-2"/></g>
       </g>
       <text x="74" y="43" font-size="20" font-weight="700" fill="#f1f5f9">Automatización</text>
@@ -78,7 +89,7 @@
       <rect x="6" y="8" width="310" height="72" rx="16" fill="#1e1b4b" opacity=".6"/>
       <rect width="310" height="72" rx="16" fill="url(#card)" stroke="#c084fc" stroke-opacity=".8" stroke-width="1.5"/>
       <g transform="translate(40 36)">
-        <path d="M0-22 19-11V11L0 22-19 11V-11Z" fill="url(#hex)" stroke="#c084fc" stroke-width="1.4"/>
+        <circle r="22" fill="url(#hex)" stroke="#c084fc" stroke-width="1.4"/>
         <g fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 6 -3-1 2 4 10-5M4-5h6v6"/></g>
       </g>
       <text x="74" y="43" font-size="20" font-weight="700" fill="#f1f5f9">Transformación Digital</text>

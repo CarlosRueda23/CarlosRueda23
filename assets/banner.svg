@@ -1,72 +1,101 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
   <title id="t">Carlos Jessid Rueda — Tecnólogo en Gestión Logística</title>
-  <desc id="d">Banner con nombre, profesión y una pila isométrica de cajas luminosas que representa la logística en evolución hacia la tecnología.</desc>
+  <desc id="d">Banner espacial con nombre y profesión: un planeta con anillos, una luna y un cohete en órbita que representan la logística despegando hacia la tecnología.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#04050d"/>
-      <stop offset=".55" stop-color="#0a0f2c"/>
-      <stop offset="1" stop-color="#1b0b3d"/>
+    <radialGradient id="bg" cx=".3" cy=".2" r="1.1">
+      <stop offset="0" stop-color="#0b1033"/>
+      <stop offset=".55" stop-color="#05061a"/>
+      <stop offset="1" stop-color="#14062e"/>
+    </radialGradient>
+    <radialGradient id="neb1" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="neb2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="neb3" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ec4899" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset=".35" stop-color="#4f46e5"/>
+      <stop offset=".75" stop-color="#3b0764"/>
+      <stop offset="1" stop-color="#12052b"/>
+    </radialGradient>
+    <radialGradient id="atmo" cx=".5" cy=".5" r=".5">
+      <stop offset=".78" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset=".86" stop-color="#38bdf8" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#f5f3ff"/>
+      <stop offset=".6" stop-color="#a5b4fc"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" x2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#c084fc" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity=".2"/>
     </linearGradient>
-    <radialGradient id="glowBlue" cx=".2" cy=".35" r=".55">
-      <stop offset="0" stop-color="#1d6bff" stop-opacity=".35"/>
-      <stop offset="1" stop-color="#1d6bff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowPurple" cx=".78" cy=".55" r=".45">
-      <stop offset="0" stop-color="#8b3dff" stop-opacity=".45"/>
-      <stop offset="1" stop-color="#8b3dff" stop-opacity="0"/>
-    </radialGradient>
     <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset=".5" stop-color="#6366f1"/>
-      <stop offset="1" stop-color="#c084fc"/>
+      <stop offset=".5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#f0abfc"/>
     </linearGradient>
     <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#38bdf8" stop-opacity=".9"/>
       <stop offset=".5" stop-color="#6366f1" stop-opacity=".25"/>
       <stop offset="1" stop-color="#c084fc" stop-opacity=".9"/>
     </linearGradient>
-    <linearGradient id="fTop" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#60a5fa" stop-opacity=".75"/>
-      <stop offset="1" stop-color="#3b82f6" stop-opacity=".35"/>
-    </linearGradient>
-    <linearGradient id="fLeft" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1e40af" stop-opacity=".85"/>
-      <stop offset="1" stop-color="#0b1a4d" stop-opacity=".9"/>
-    </linearGradient>
-    <linearGradient id="fRight" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7c3aed" stop-opacity=".8"/>
-      <stop offset="1" stop-color="#2e1065" stop-opacity=".9"/>
-    </linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="trail" x1="0" x2="1">
       <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".9"/>
     </linearGradient>
-    <mask id="gridMask"><rect x="0" y="292" width="1200" height="108" fill="url(#fade)"/></mask>
+    <pattern id="starsA" width="240" height="160" patternUnits="userSpaceOnUse">
+      <g fill="#fff">
+        <circle cx="12" cy="20" r=".8" opacity=".7"/><circle cx="70" cy="92" r="1.1" opacity=".9"/>
+        <circle cx="132" cy="38" r=".7" opacity=".5"/><circle cx="190" cy="122" r="1" opacity=".8"/>
+        <circle cx="222" cy="14" r=".6" opacity=".6"/><circle cx="40" cy="140" r=".7" opacity=".5"/>
+        <circle cx="160" cy="76" r=".5" opacity=".6"/><circle cx="102" cy="150" r=".9" opacity=".7"/>
+      </g>
+    </pattern>
+    <pattern id="starsB" width="370" height="230" patternUnits="userSpaceOnUse" patternTransform="translate(60 30)">
+      <g fill="#bae6fd">
+        <circle cx="30" cy="60" r="1.3" opacity=".8"/><circle cx="210" cy="30" r="1.1" opacity=".7"/>
+        <circle cx="300" cy="170" r="1.4" opacity=".9"/><circle cx="120" cy="200" r="1" opacity=".6"/>
+      </g>
+    </pattern>
     <clipPath id="round"><rect width="1200" height="400" rx="24"/></clipPath>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
+    <clipPath id="pClip"><circle r="118"/></clipPath>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-    <!-- Cubo isométrico: radio 40 (arista 40) -->
-    <g id="cube">
-      <path d="M0-40 34.64-20 0 0-34.64-20Z" fill="url(#fTop)"/>
-      <path d="M-34.64-20 0 0 0 40-34.64 20Z" fill="url(#fLeft)"/>
-      <path d="M0 0 34.64-20 34.64 20 0 40Z" fill="url(#fRight)"/>
-      <path d="M0-40 34.64-20 34.64 20 0 40-34.64 20-34.64-20Z M-34.64-20 0 0 34.64-20 M0 0V40" fill="none" stroke="#7dd3fc" stroke-width="1.6" stroke-linejoin="round"/>
-      <path d="M-17.32-30 17.32-10" stroke="#e0f2fe" stroke-opacity=".55" stroke-width="1.2"/>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+    <g id="rocket">
+      <ellipse class="flame" cx="-17" cy="0" rx="9" ry="3.6" fill="#fbbf24"/>
+      <ellipse cx="-14" cy="0" rx="5" ry="2.2" fill="#fef3c7"/>
+      <path d="M-10-5-16-10-12-3ZM-10 5-16 10-12 3Z" fill="#c084fc"/>
+      <path d="M16 0C10-7-4-7-11-5V5C-4 7 10 7 16 0Z" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1"/>
+      <circle cx="4" cy="0" r="2.6" fill="#1e3a8a" stroke="#38bdf8" stroke-width=".8"/>
     </g>
     <style>
-      .float{animation:float 6s ease-in-out infinite}
-      .pulse{animation:pulse 3.2s ease-in-out infinite}
       .tw{animation:tw 4s ease-in-out infinite}
       .tw2{animation:tw 5s ease-in-out 1.5s infinite}
-      .scan{animation:scan 7s linear infinite}
-      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-      @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
-      @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
-      @keyframes scan{0%{transform:translateX(-200px)}100%{transform:translateX(1400px)}}
-      @media (prefers-reduced-motion:reduce){.float,.pulse,.tw,.tw2,.scan{animation:none}}
+      .tw3{animation:tw 3.2s ease-in-out .8s infinite}
+      .float{animation:float 7s ease-in-out infinite}
+      .flame{animation:fl .25s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:right center}
+      .shoot{animation:shoot 9s ease-in 2s infinite}
+      .pulse{animation:pulse 3.2s ease-in-out infinite}
+      @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      @keyframes fl{from{transform:scaleX(.7)}to{transform:scaleX(1.25)}}
+      @keyframes shoot{0%{transform:translate(0,0);opacity:0}3%{opacity:1}12%{transform:translate(-420px,170px);opacity:0}100%{transform:translate(-420px,170px);opacity:0}}
+      @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+      @media (prefers-reduced-motion:reduce){.tw,.tw2,.tw3,.float,.flame,.shoot,.pulse{animation:none}}
       .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
       .mono{font-family:Consolas,'SFMono-Regular','Liberation Mono',Menlo,monospace}
     </style>
@@ -74,69 +103,90 @@
 
   <g clip-path="url(#round)">
     <rect width="1200" height="400" fill="url(#bg)"/>
-    <rect width="1200" height="400" fill="url(#glowBlue)"/>
-    <rect width="1200" height="400" fill="url(#glowPurple)"/>
-
-    <!-- Suelo en perspectiva -->
-    <g mask="url(#gridMask)" stroke="#6366f1" stroke-opacity=".55" stroke-width="1">
-      <path d="M0 300H1200M0 307H1200M0 317H1200M0 331H1200M0 350H1200M0 374H1200"/>
-      <path d="M600 292 -900 400M600 292 -500 400M600 292 -150 400M600 292 150 400M600 292 380 400M600 292 600 400M600 292 820 400M600 292 1050 400M600 292 1350 400M600 292 1700 400M600 292 2100 400"/>
+    <!-- Nebulosas -->
+    <ellipse cx="880" cy="160" rx="380" ry="220" fill="url(#neb1)"/>
+    <ellipse cx="170" cy="70" rx="320" ry="170" fill="url(#neb2)"/>
+    <ellipse cx="640" cy="380" rx="300" ry="120" fill="url(#neb3)"/>
+    <!-- Campo de estrellas -->
+    <rect width="1200" height="400" fill="url(#starsA)"/>
+    <rect width="1200" height="400" fill="url(#starsB)"/>
+    <g fill="#fff">
+      <circle class="tw" cx="120" cy="52" r="1.8"/>
+      <circle class="tw2" cx="402" cy="36" r="1.5"/>
+      <circle class="tw3" cx="690" cy="66" r="1.7"/>
+      <circle class="tw" cx="1112" cy="44" r="1.9"/>
+      <circle class="tw2" cx="1150" cy="330" r="1.5"/>
+      <circle class="tw3" cx="560" cy="118" r="1.4"/>
+      <circle class="tw" cx="770" cy="372" r="1.4"/>
     </g>
-
-    <!-- Línea de escaneo -->
-    <rect class="scan" x="0" y="0" width="120" height="400" fill="#38bdf8" opacity=".05"/>
-
-    <!-- Partículas -->
-    <g fill="#bae6fd">
-      <circle class="tw" cx="120" cy="52" r="1.6"/>
-      <circle class="tw2" cx="402" cy="36" r="1.2"/>
-      <circle class="tw" cx="702" cy="70" r="1.4"/>
-      <circle class="tw2" cx="1110" cy="48" r="1.6"/>
-      <circle class="tw" cx="1040" cy="330" r="1.2"/>
-      <circle class="tw2" cx="770" cy="140" r="1.1"/>
-      <circle class="tw" cx="560" cy="110" r="1.3"/>
+    <!-- Destellos en cruz -->
+    <g stroke="#e0f2fe" stroke-linecap="round" class="tw2">
+      <path d="M690 54v24M678 66h24" stroke-opacity=".6"/>
+      <path d="M1112 34v20M1102 44h20" stroke-opacity=".6"/>
     </g>
+    <!-- Estrella fugaz -->
+    <g class="shoot"><path d="M1060 20h-90" stroke="url(#trail)" stroke-width="2" stroke-linecap="round" transform="rotate(-22 1060 20)"/></g>
 
-    <!-- Escena isométrica: pila de cajas + cubo flotante -->
-    <g transform="translate(930 236)">
-      <ellipse cx="0" cy="70" rx="150" ry="34" fill="#7c3aed" opacity=".45" filter="url(#soft)"/>
-      <ellipse class="pulse" cx="0" cy="62" rx="118" ry="30" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 6"/>
-      <ellipse cx="0" cy="62" rx="150" ry="40" fill="none" stroke="#a78bfa" stroke-opacity=".35" stroke-width="1"/>
-      <g filter="url(#glow)">
-        <use href="#cube" xlink:href="#cube" x="0" y="0"/>
-        <use href="#cube" xlink:href="#cube" x="34.64" y="20"/>
-        <use href="#cube" xlink:href="#cube" x="-34.64" y="20"/>
-        <use href="#cube" xlink:href="#cube" x="0" y="40"/>
-        <use href="#cube" xlink:href="#cube" x="0" y="-40"/>
-        <use href="#cube" xlink:href="#cube" x="34.64" y="-20"/>
+    <!-- Horizonte planetario inferior -->
+    <circle cx="600" cy="1460" r="1080" fill="#0a0826" stroke="#6366f1" stroke-opacity=".6" stroke-width="2"/>
+    <circle cx="600" cy="1460" r="1086" fill="none" stroke="#38bdf8" stroke-opacity=".25" stroke-width="10" filter="url(#soft)"/>
+
+    <!-- Sistema planetario -->
+    <g transform="translate(945 210)">
+      <circle r="170" fill="#4c1d95" opacity=".35" filter="url(#soft)"/>
+      <!-- Anillo (parte trasera) -->
+      <g transform="rotate(-16)">
+        <path d="M-205 0A205 44 0 0 1 205 0" fill="none" stroke="url(#ring)" stroke-width="9" opacity=".55"/>
+        <path d="M-180 0A180 36 0 0 1 180 0" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".4"/>
       </g>
+      <!-- Planeta -->
+      <circle r="118" fill="url(#planet)"/>
+      <g clip-path="url(#pClip)" fill="none" stroke-linecap="round">
+        <path d="M-130-40C-60-58 40-30 130-52" stroke="#a5b4fc" stroke-opacity=".22" stroke-width="10"/>
+        <path d="M-130 10C-50-6 60 20 130 0" stroke="#38bdf8" stroke-opacity=".18" stroke-width="16"/>
+        <path d="M-130 62C-40 48 50 74 130 54" stroke="#c084fc" stroke-opacity=".2" stroke-width="8"/>
+        <ellipse cx="-34" cy="-46" rx="16" ry="7" fill="#e0f2fe" fill-opacity=".12" stroke="none"/>
+      </g>
+      <circle r="132" fill="url(#atmo)"/>
+      <!-- Anillo (parte delantera) -->
+      <g transform="rotate(-16)">
+        <path d="M-205 0A205 44 0 0 0 205 0" fill="none" stroke="url(#ring)" stroke-width="9"/>
+        <path d="M-180 0A180 36 0 0 0 180 0" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".7"/>
+      </g>
+      <!-- Luna -->
       <g class="float">
-        <path d="M0-92V-140" stroke="#38bdf8" stroke-opacity=".5" stroke-dasharray="2 5"/>
-        <g transform="translate(0 -170) scale(.95)" filter="url(#glow)">
-          <use href="#cube" xlink:href="#cube"/>
-        </g>
-        <circle class="pulse" cx="0" cy="-170" r="62" fill="none" stroke="#c084fc" stroke-opacity=".5" stroke-width="1"/>
+        <circle cx="-175" cy="-120" r="22" fill="url(#moon)" filter="url(#glow)"/>
+        <circle cx="-182" cy="-126" r="4" fill="#6366f1" opacity=".35"/>
+        <circle cx="-168" cy="-112" r="2.6" fill="#6366f1" opacity=".35"/>
+      </g>
+      <!-- Órbita del cohete -->
+      <ellipse rx="160" ry="150" fill="none" stroke="#38bdf8" stroke-opacity=".35" stroke-dasharray="3 7" transform="rotate(20)"/>
+      <g filter="url(#glow)" transform="rotate(20)">
+        <use href="#rocket" xlink:href="#rocket">
+          <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" path="M160 0A160 150 0 1 1-160 0A160 150 0 1 1 160 0Z"/>
+        </use>
       </g>
       <!-- Etiquetas HUD -->
       <g class="mono" font-size="12" fill="#93c5fd" letter-spacing="1.5">
-        <path d="M78-150h52l14 14" fill="none" stroke="#38bdf8" stroke-opacity=".7"/>
-        <text x="148" y="-130">DIGITAL</text>
-        <path d="M-88 30h-56l-14 14" fill="none" stroke="#a78bfa" stroke-opacity=".7"/>
-        <text x="-235" y="50">LOGÍSTICA</text>
+        <circle class="pulse" cx="-60" cy="-150" r="3" fill="#38bdf8"/>
+        <text x="-48" y="-164" fill="#7dd3fc">ÓRBITA DIGITAL</text>
+        <path d="M-60-150-48-160" stroke="#38bdf8" stroke-opacity=".7"/>
+        <circle class="pulse" cx="-84" cy="70" r="3" fill="#c084fc"/>
+        <path d="M-84 70l-14 14h-44" fill="none" stroke="#a78bfa" stroke-opacity=".7"/>
+        <text x="-148" y="88" text-anchor="end" fill="#d8b4fe">PLANETA LOGÍSTICA</text>
       </g>
     </g>
 
     <!-- Texto -->
     <g class="sans">
-      <text class="mono" x="72" y="96" font-size="15" fill="#38bdf8" letter-spacing="3">&lt;/&gt; PERFIL PROFESIONAL</text>
+      <text class="mono" x="72" y="96" font-size="15" fill="#38bdf8" letter-spacing="3">✦ MISIÓN · PERFIL PROFESIONAL</text>
       <rect x="72" y="108" width="60" height="3" rx="1.5" fill="url(#name)"/>
-      <!-- Nombre con extrusión 3D -->
       <g font-size="70" font-weight="800" letter-spacing="1">
-        <g fill="#2e1065">
+        <g fill="#1e0b4b">
           <text x="78" y="186">CARLOS JESSID</text>
           <text x="78" y="260">RUEDA</text>
         </g>
-        <g fill="#3b1d8f">
+        <g fill="#312e81">
           <text x="76" y="184">CARLOS JESSID</text>
           <text x="76" y="258">RUEDA</text>
         </g>
@@ -149,12 +199,12 @@
       </g>
       <text x="74" y="298" font-size="19" font-weight="600" fill="#cbd5e1" letter-spacing="4.5">TECNÓLOGO EN GESTIÓN LOGÍSTICA</text>
       <g class="mono" font-size="13" letter-spacing="1">
-        <rect x="72" y="320" width="192" height="34" rx="17" fill="#0b1238" stroke="#38bdf8" stroke-opacity=".7"/>
+        <rect x="72" y="320" width="192" height="34" rx="17" fill="#071233" stroke="#38bdf8" stroke-opacity=".7"/>
         <text x="168" y="342" text-anchor="middle" fill="#7dd3fc">10+ AÑOS · LOGÍSTICA</text>
-        <rect x="276" y="320" width="262" height="34" rx="17" fill="#130b38" stroke="#818cf8" stroke-opacity=".7"/>
+        <rect x="276" y="320" width="262" height="34" rx="17" fill="#0f0b38" stroke="#818cf8" stroke-opacity=".7"/>
         <text x="407" y="342" text-anchor="middle" fill="#a5b4fc">3 AÑOS · SERVICIO AL CLIENTE</text>
-        <rect x="550" y="320" width="204" height="34" rx="17" fill="#1c0b3a" stroke="#c084fc" stroke-opacity=".7"/>
-        <text x="652" y="342" text-anchor="middle" fill="#d8b4fe">→ EVOLUCIÓN DIGITAL</text>
+        <rect x="550" y="320" width="214" height="34" rx="17" fill="#1c0b3a" stroke="#c084fc" stroke-opacity=".7"/>
+        <text x="657" y="342" text-anchor="middle" fill="#e9d5ff">▲ DESPEGUE DIGITAL</text>
       </g>
     </g>
 
